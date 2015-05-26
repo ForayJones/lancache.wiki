@@ -1,4 +1,8 @@
 Welcome to the lancache wiki!  
+
+While you could use 6 interfaces, one per IP, it would be easier to use IP aliasing to  
+add multiple IP addresses to a single interface.  
+ *Link: [How do I add interface aliases using Network Manager GUI?](http://askubuntu.com/questions/442318/how-do-i-add-interface-aliases-using-network-manager-gui)
   
 **dnsmasq config:**   
  -Change the IP to your server's   
