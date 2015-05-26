@@ -38,3 +38,11 @@ add multiple IP addresses to a single interface.
     address=/wpc.11df.deltacdn.net/192.168.1.106  
     address=/11df-eu-lb.wpc.edgecastcdn.net/192.168.1.106  
     address=/11df-eu-lb.apr-11df.edgecastdns.net/192.168.1.106  
+  
+**My Setup**  
+* I am currently using Ubuntu 15.04 on a dual Xeon quad core CPU with 24GiB of memory.  
+* My filesystem is ZFS on Linux, where I use 6 250GB SSDs in raidz1.  
+* I use bonded dual 10G links to my switch.  
+  
+**Issues**
+* LoL caches just fine on the first download but subsequent downloads stall midway.
