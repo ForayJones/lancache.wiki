@@ -1,8 +1,9 @@
 Welcome to the lancache wiki!  
   
-**dnsmasq config: ** 
+**dnsmasq config:**   
  -Change the IP to your server's   
-  
+
+`  
 address=/lancache-steam/192.168.1.100  
 address=/*.cs.steampowered.com/192.168.1.100  
 address=/cs.steampowered.com/192.168.1.100  
@@ -40,3 +41,4 @@ address=/cdn.gog.com/192.168.1.106
 address=/wpc.11df.deltacdn.net/192.168.1.106  
 address=/11df-eu-lb.wpc.edgecastcdn.net/192.168.1.106  
 address=/11df-eu-lb.apr-11df.edgecastdns.net/192.168.1.106  
+`
