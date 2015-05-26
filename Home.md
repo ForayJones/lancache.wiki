@@ -9,7 +9,7 @@ add multiple IP addresses to a single interface.
  -Change the IP to your server's   
   
     address=/lancache-steam/192.168.1.100  
-    address=/*.cs.steampowered.com/192.168.1.100  
+    address=/.cs.steampowered.com/192.168.1.100  
     address=/cs.steampowered.com/192.168.1.100  
     address=/content1.steampowered.com/192.168.1.100  
     address=/content2.steampowered.com/192.168.1.100  
