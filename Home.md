@@ -1,7 +1,7 @@
 Welcome to the lancache wiki!  
   
 dnsmasq config:  
-*Change the IP to your server's   
+ -Change the IP to your server's   
 address=/lancache-steam/192.168.1.100  
 address=/*.cs.steampowered.com/192.168.1.100  
 address=/cs.steampowered.com/192.168.1.100  
